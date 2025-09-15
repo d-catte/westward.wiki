@@ -14,7 +14,7 @@ As of right now, the following can be modified using data files:
 ## Locating Data Files
 Data files are located in the `gameData` folder that will be created once the game is ran for the first time in the working directory. Inside this folder there will be all of the data files.
 
-## Replacing Assets and Audio
+## Assets and Audio
 To replace an already existing asset or audio file, simply remove the original file and place in your new file, then rename the new file to the original file's name. Assets are located in the `asset` folder and audio is located in the `audio` and `sfx` folders.
 
 **Note**: Ensure that replaced assets have the same resolution, aspect ratio, and file format as the original. This will prevent image stretching.
