@@ -119,7 +119,7 @@ Constraints exist of the following parts:
 2. Compare Operator: The compare operation that is going to occur between the member's value and the given value
 3. Values: Can either be a `stringValue` or an `intValue`
 
-Valid constraint arguments are: `money`, `itemCount`, `clothesCount`, `status`, `gender`, `temp`, `currentDay`, `currentMile`, `role`, and `foodCount`.
+Valid constraint arguments are: `money`, `itemCount`, `clothesCount`, `status`, `gender`, `temp`, `currentDay`, `currentMile`, `role`, `memberCount`, and `foodCount`.
 
 Valid constraint compare operators are: `!:` (not), `==` (equals), `>`, and `<`.
 
