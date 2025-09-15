@@ -262,3 +262,21 @@ Valid additional attributes are: `bonusMoney` (int), bonusHealth` (int), `bonusP
 To remove a role, remove its entry in the json file. If it is the last entry in the file, remember to remove the ending comma in the preceding entry.
 
 To edit a role's data, modify the value(s) and save the file.
+
+## Screens and Screen Data
+**Screen and Screen Data documentation coming soon**
+
+## Statuses
+**Status documentation coming soon**
+
+## Translations
+Translations provide an easy way to have the game appear in different languages. English, Spanish (ES), and French are supported by default, but more can be added by adding a new file in the `lang` folder. Simple name the file the abbreviated language name (Ex: English -> en) and make it a json file. The file structure should be as follows:
+```json
+{
+  "translation.1": "Translation 1",
+  "translation.2": "Translation 2"
+}
+```
+A complete list of all translations can be found in the `lang/en.json` file. Simply just copy the entire json into your new language file and translation each line. Do **NOT** change the keys (the first text on each line). If you have created 100% complete translation and would like to donate your work to this project, please create an issue and upload your lang.json file. 
+
+Existing translations can also be changed. Just edit the line that has the key you want to change. Restart the game to see the changes occur.
