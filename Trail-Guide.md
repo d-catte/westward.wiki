@@ -15,9 +15,9 @@ The top button will open the menu to create a new game. The button below that wi
 The list of buttons in the center of the screen will allow you to change the in-game language to the language selection. The button in the top right will take you back to the main menu. Most menus will have this button or a similar one, so it won't be described again.
 
 ### Settings Menu
-<img width="601" height="499" alt="image" src="https://github.com/user-attachments/assets/a369ca08-cff2-48ab-a9f9-6c22422da3f5" />
+<img width="601" height="499" alt="image" src="https://github.com/user-attachments/assets/8f3acd7e-5f10-4100-9bdb-f611dd7c9a47" />
 
-The top slider adjusts the percent volume of the in-game music. The slider below that adjusts the percent volume of sound effects such as the sound played when clicking on buttons. The button below those opens the wiki (the site you are currently viewing).
+The top slider adjusts the percent volume of the in-game music. The slider below that adjusts the percent volume of sound effects such as the sound played when clicking on buttons. The FPS slider adjusts the FPS limit in the game. Increasing this will make the game smoother at the expense of more CPU and GPU utilization. The button below those opens the wiki (the site you are currently viewing).
 
 ### Load Game Menu
 <img width="601" height="499" alt="image" src="https://github.com/user-attachments/assets/129a3160-bdc4-4f76-ae57-178179169618" />
