@@ -6,4 +6,4 @@ Westward is a reimplementation of the original Oregon Trail game released in 197
 Westward is a text-based game written in Java and C++. The rendering frontend using [Dear ImGUI](https://github.com/ocornut/imgui) with an LWJGL/GLFW3 backend. This setup ensures a minimum requirement of at least 250MB of RAM and dedicated graphics are not required. Integrated graphics will run the game very well. The minimum required major JRE/JDK version is 21.
 
 ## Startup
-Download the game's jar file. Run the following command in the console/terminal: `java -Xmx250M -jar westward.jar`. Replace the jar file name with the correct version that you have.
+Download the game's jar file. Run the following command in the console/terminal: `java -Xmx250M -jar westward.jar`. Replace the jar file name (`westward.jar`) with the correct version that you have.
