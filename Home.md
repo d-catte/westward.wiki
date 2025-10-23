@@ -16,4 +16,5 @@ Download the correct version for your system:
 - Linux (arm): Unsupported
 - MacOS (x86): Unsupported
 - MacOS (arm): `westward-macos-arm`
+
 Run the executable by double-clicking the file. Linux users may need to run `chmod +x` on the file to make it executable. 
