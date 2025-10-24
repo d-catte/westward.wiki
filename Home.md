@@ -15,7 +15,7 @@ Download the correct version for your system:
 - Windows 10 and older (arm): Unsupported
 - Linux (x86): `westward-linux-x86`
 - Linux (arm): Unsupported
-- MacOS (x86): Unsupported
+- MacOS (x86): `westward-macos-x86`
 - MacOS (arm): `westward-macos-arm`
 
 Running the program:
