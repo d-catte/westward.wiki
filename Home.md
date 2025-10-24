@@ -11,7 +11,8 @@ Download the game's jar file. Run the following command in the console/terminal:
 ## Startup (Native File)
 Download the correct version for your system:
 - Windows (x86): `westward-windows-x86.app` and `Westward-Windows.bat`
-- Windows (arm): Unsupported
+- Windows **11** (arm): `westward-windows-x86.app` and `Westward-Windows.bat` via Prism Emulation
+- Windows 10 and older (arm): Unsupported
 - Linux (x86): `westward-linux-x86`
 - Linux (arm): Unsupported
 - MacOS (x86): Unsupported
