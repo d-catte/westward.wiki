@@ -10,11 +10,14 @@ Download the game's jar file. Run the following command in the console/terminal:
 
 ## Startup (Native File)
 Download the correct version for your system:
-- Windows (x86): `westward-windows-x86.exe`
+- Windows (x86): `westward-windows-x86.app` and `Westward-Windows.bat`
 - Windows (arm): Unsupported
 - Linux (x86): `westward-linux-x86`
 - Linux (arm): Unsupported
 - MacOS (x86): Unsupported
 - MacOS (arm): `westward-macos-arm`
 
-Run the executable by double-clicking the file. Linux users may need to run `chmod +x` on the file to make it executable. 
+Running the program:
+- Windows: Double-click `Westward-Windows.bat` to start the application. You can create a shortcut to this bat file to run the program from a remote location
+- Linux: Users may need to run `chmod +x` on the application file to make it executable. Then simply double-click or execute it in terminal
+- MacOS: Users should be able to double-click on the file. A popup may appear to allow the app to run
