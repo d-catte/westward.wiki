@@ -187,6 +187,7 @@ Landmarks can be added, removed, and editing in the `landmarks.json` file. The f
     "screenId": "fortKearney",
     "spritePath": "fortLaramieSprite",
     "shopScreenId": "fortKearneyShop",
+    "hasRiver": true,
     "mile": 0
   },
   {
@@ -217,6 +218,7 @@ To add a landmark, add a new entry to the bottom of the json file:
     "name": "New Landmark",            // Landmark name
     "screenId": "new",                 // Landmark screen id
     "spritePath": "new",               // The asset name
+    "hasRiver": true,                  // If a river can be crossed
     "mile": 104                        // Mile marker
   }
 ]
