@@ -103,7 +103,7 @@ To add an event, add a new entry to the json file at the end of the file:
 
 Valid event types are: `sickness`, `injury`, `pregnancy`, or it can be left blank (don't type the line).
 
-Valid action types are: `ADD_STATUS_MEMBER`, `REMOVE_MONEY`, `REMOVE_ITEMS`, `KILL`, and `SHOW_SCREEN`.
+Valid action types are: `ADD_STATUS_MEMBER`, `REMOVE_MONEY`, `REMOVE_ITEMS`, `KILL`, `BREAK_WAGON`, and `SHOW_SCREEN`.
 
 ### Amounts
 Amounts create a loot pool that the game selects a value from. They consist of the following parts:
