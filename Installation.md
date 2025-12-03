@@ -26,7 +26,7 @@ to the desktop. Double click the shortcut on the desktop to run the game.
 file's directory and put the name of the downloaded file to run it.
 5. Launching from the desktop depends on the distribution. Review your distribution's documentation to launch applications from the desktop.
 
-## MacOS Installation Guide
+## MacOS Installation Guide (Incomplete)
 **The Jar Installation is highly recommended instead of this installation method as it is more simplistic.**
 1. Navigate to [itch.io](https://d-catte.itch.io/westward).
 2. Download the latest version for MacOS. If you are on a M-series Mac or any Mac that has Apple Silicon, download the file that has the word `arm` in it and has the MacOS icon next to it. Else download the one that has `Intel` in the name and has the MacOS icon next to it.
