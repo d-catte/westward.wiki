@@ -38,4 +38,7 @@ file's directory and put the name of the downloaded file to run it.
 2. Download the `.jar` file. Move the file to wherever you would like the data stored.
 3. If Java isn't installed on your computer, install it [here](https://adoptium.net/). 
 Run the Java installer after it finishes downloading.
-4. Double-click the `.jar` file to run Westward
+4. Double-click the `.jar` file to run Westward. If double-clicking is not launching the jar,
+right-click on the jar and select `Open with` (this option will be labeled differently on every OS) and select
+`Java`. If `Java` isn't available, open the terminal (console on Windows). Run `cd /path/to/westward_folder`. 
+Then run `java -jar <westward_filename>.jar`.
