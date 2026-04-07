@@ -30,7 +30,7 @@ to the desktop. Double click the shortcut on the desktop to run the game.
 
 ## macOS Installation Guide (🚧Incomplete🚧)
 1. Navigate to the [Westward website](https://d-catte.github.io/westward/).
-2. Download the latest version of the launcher for MacOS. If you are on a M-series Mac or any Mac that has Apple Silicon, download the file labeled `Apple Silicon`, else download the one `Intel` one.
+2. Download the latest version of the launcher for macOS. If you are on a M-series Mac or any Mac that has Apple Silicon, download the file labeled `Apple Silicon`, else download the one `Intel` one.
 3. Once downloaded, move the downloaded file to a location on your Mac where you want the data saved.
 4. Double-click on the launcher file. If macOS asks for permissions to launch, grant them on the popup menu. This will launch the launcher. Press `Install` to download the game, then click `Play` once it installs.
 5. If you want launch from the desktop, hold `Option` and `Command` while dragging the launch file to the desktop to create a shortcut. Then double-click the shortcut on the desktop to launch the launcher.
